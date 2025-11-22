@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ota yhteyttä - Nuvio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Nuvio.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Etusivu</a></li>
+            <li><a href="palvelut.html">Palvelut</a></li>
+            <li><a href="yhteystiedot.html" class="active">Ota yhteyttä</a></li>
+        </ul>
+        <a href="yhteystiedot.html" class="btn-nav">Pyydä tarjous</a>
+    </nav>
+
+    <div class="container contact-wrapper">
+        <div class="contact-info">
+            <h1>Pyydä tarjous tai kysy lisää</h1>
+            <p>Vastaamme yhteydenottoihin nopeasti, useimmiten saman päivän aikana. Kartoituskäynti on aina ilmainen.</p>
+            
+            <div class="info-box">
+                <h3>Nuvio Siivouspalvelut</h3>
+                <p>📞 040 123 4567</p>
+                <p>📧 myynti@nuvio.fi</p>
+                <p>📍 Helsinki / Espoo / Vantaa</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <form>
+                <label>Nimi</label>
+                <input type="text" placeholder="Etunimi Sukunimi" required>
+
+                <label>Sähköposti</label>
+                <input type="email" placeholder="esim. matti@yritys.fi" required>
+
+                <label>Puhelinnumero</label>
+                <input type="tel" placeholder="040..." required>
+
+                <label>Mistä palvelusta olet kiinnostunut?</label>
+                <select>
+                    <option>Kotisiivous</option>
+                    <option>Muuttosiivous</option>
+                    <option>Yrityssiivous</option>
+                    <option>Muu / En osaa sanoa</option>
+                </select>
+
+                <label>Viesti / Lisätiedot kohteesta</label>
+                <textarea rows="5" placeholder="Kerro lyhyesti kohteesta (neliöt, sijainti, toiveet)..."></textarea>
+
+                <button type="submit" class="btn-primary full-width">Lähetä tarjouspyyntö</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Siivouspalvelu Nuvio.</p>
+    </footer>
+
+</body>
+</html>
